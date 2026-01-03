@@ -170,6 +170,7 @@ window.addEventListener('scroll', () => {
   let current = '';
   sections.forEach(section => {
     const sectionTop = section.offsetTop;
+   
     // Offset for sticky header
     if (pageYOffset >= (sectionTop - 150)) {
       current = section.getAttribute('id') || '';
